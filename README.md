@@ -28,7 +28,7 @@ Requiere Docker Desktop con Compose. Desde esta carpeta:
 docker compose up --build
 ```
 
-Compose levanta PostgreSQL y la API; los datos de PostgreSQL persisten en el volumen `postgres_data`. La API queda en `http://localhost:8080`. Para detener los servicios usa `docker compose down`; para borrar también la base persistida, usa `docker compose down -v`.
+Compose levanta PostgreSQL y la API; los datos de PostgreSQL persisten en el volumen `postgres_data`. La API queda en `http://localhost:9080` (puerto local `9080`, puerto del contenedor `8080`). Para detener los servicios usa `docker compose down`; para borrar también la base persistida, usa `docker compose down -v`.
 
 Los valores predeterminados son solo para desarrollo. Antes de iniciar, configura contraseñas propias en un archivo `.env` local:
 
