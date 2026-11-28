@@ -12,6 +12,16 @@ Requiere JDK 21 o superior. Desde esta carpeta:
 
 La API queda disponible en `http://localhost:8080`. Usa H2 en modo archivo y crea el catálogo inicial en el primer arranque. La base queda en `data/`.
 
+## Pruebas
+
+Ejecuta las pruebas unitarias del backend con:
+
+```powershell
+.\mvnw.cmd test
+```
+
+El build de Docker Compose también ejecuta las pruebas antes de empaquetar la API.
+
 Credenciales locales de desarrollo: `admin` / `admin1234`. Cambia ambas antes de desplegar:
 
 ```powershell
